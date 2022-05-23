@@ -1,0 +1,46 @@
+Resources
+* https://www.youtube.com/watch?v=FU_pY2sTwTA
+* https://www.youtube.com/watch?v=wCcARVbL_Dk
+* https://www.gps.gov/multimedia/poster/poster-web.pdf
+* https://www.youtube.com/watch?v=U3eX6QKS9kY
+* https://www.youtube.com/watch?v=o1Fyn_h6LKU&list=PLGvhNIiu1ubyEOJga50LJMzVXtbUq6CPo&index=1
+
+NAVSTAR (US), GLONASS (RU), GALLEO (EU), IRNSS (India - non Global), BEI-DOuw2 (China - non Global)
+
+Principles :
+* Comprised of a GPS satellite sending the location of the satellite w/r to Earth and the time (based on Atomic Clock found on board).
+* The Receiver receives this time stamp and determines its distance from the satellite based on the time the signal was launched vs the time the signal was received. 
+* The Ground Stations utilize radars to determine the satellite's location in space and update the satellite with its location with respect to earth since moon's gravity affects the satellite's movement in the orbit.
+Location Mapping (trilateration not to be confused with triangulation nor multilateration): 
+* 2D trilateration - calculates Latitude and Longitude (Meridians)
+* 3D trilateration - same as 2D but includes altitude. 
+Hardware on board of a satellite:
+* GPS almanac: used by GPS satellite to keep track of its own location with respect to earth; also this information is updated from ground stations.
+* Atomic Clock.
+Precision:
+* 1 ns delay causes 1 foot (13 cm; sounds like it should be much greater distance) error.
+* Ionosphere affects precision of the signal since the signal passing thru it experiences refraction.
+* Clock precision of a GPS receiver:   1/10^5 or 10/10^6  (ten of a billionth) of a second.
+* General Relativity
+    * Gravity Effect (General Relativity): Time runs faster as gravitation force weakens meaning satellite clocks run faster causing -7 us delay every 24 hours.
+    * Speed Effect (Special Relativity): Due to Satellite to Earth rotational speed difference, the satellite's clock run +45.850 us slower every 24 hours.
+    * 45.850 us - 7 us = 38.6 us per day (10 km per day pseudo-range error) - resolved by running the GPS receiver's clocks at slightly slower frequency  (10.22999999543 MHz instead of 10.23 MHz)
+Projections:
+* Mollweide Projection (True Shape)
+* Cylindrical equal-area Projection (True Area))
+* Mercator Projection (True Direction).
+* Lambert Conformal Conic Projection (cone over the earth; earth is projected onto the cone; the cone is unrolled.)
+* All projections distort the earth.
+
+Datums and Coordinate systems:
+* Datum defines where a cartesian origin is set (NAD83, NAD27 all use different geographical location). 
+* Datum defines the quantification of size and shape of the earth.
+* When using GPS with a map, the datum and the coordinate systems must match.
+* GPS actually operates based on Datum WGS84 and the ECEF (Earth Center4ed Earth Fixed) coordinate system.
+* Two types of coordinate systems:
+    * Angular Coordinate System (Lat/Long is a commonly used by GPS)
+    * Rectangular coordinate system (UTM/UPS Universal Transverse Mercator is commonly used by GPS)
+
+UTM/UPS
+* Example: 11T 0557442m E 4836621m N
+MGRS
