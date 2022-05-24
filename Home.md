@@ -55,12 +55,13 @@
 * GPS is comprised of 
     * **GPS satellite**: 
         * sends two major pieces of information which are 
-            * the **location** of the satellite with respect to the Earth.
-            * the **time** the signal was sent (based on **Atomic Clock** found on board).
+            * the **Satellite Tx time** the signal was launched by the satellite (based on **Atomic Clock** found on board).
+            * the **Satellite's location** with respect to the Earth at the time of transmission.
         * Contains these hardware:
             * **GPS almanac**: used by **GPS satellite** to keep track of its own **location** with respect to earth; also this information is updated from ground stations.
             * **Atomic Clock**.
-    * **GPS Receiver**: receives this **time stamp** and determines its **distance** from the satellite based on the **time** the signal was launched vs the time the signal was received. 
+    * **GPS Receiver**:
+        * receives the **Satellite Tx time** stamp and determines its **distance** from the satellite based on the **Satellite Tx time** and the **Receiver's Rx time**. 
     * The **Ground Stations** utilize **radars** to determine the satellite's **location** in space and update the satellite with its **location** with respect to earth since moon's gravity affects the satellite's movement in the orbit.
 Location Mapping (**trilateration** not to be confused with **triangulation** nor **multilateration**): 
 * **2D trilateration** - calculates **Latitude** and **Longitude** (Meridians)
