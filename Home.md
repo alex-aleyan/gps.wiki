@@ -55,10 +55,10 @@
 
 **NAVSTAR** (US), **GLONASS** (RU), **GALLEO** (EU), **IRNSS** (India - non Global), **BEI-DOuw2** (China - non Global)
 
-Principles :
+#### Overview :
 * GPS is comprised of 
-    * a **GPS satellite** sending the location of the satellite w/r to Earth and the time (based on **Atomic Clock** found on board).
-    * The **Receiver** receives this **time stamp** and determines its **distance** from the satellite based on the **time** the signal was launched vs the time the signal was received. 
+    * **GPS satellite**: sends the location of the satellite w/r to Earth and the time the signal was sent (based on **Atomic Clock** found on board).
+    * **GPS Receiver**: receives this **time stamp** and determines its **distance** from the satellite based on the **time** the signal was launched vs the time the signal was received. 
     * The **Ground Stations** utilize **radars** to determine the satellite's **location** in space and update the satellite with its **location** with respect to earth since moon's gravity affects the satellite's movement in the orbit.
 Location Mapping (**trilateration** not to be confused with **triangulation** nor **multilateration**): 
 * **2D trilateration** - calculates **Latitude** and **Longitude** (Meridians)
@@ -94,3 +94,6 @@ Projections:
 UTM/UPS
 * Example: 11T 0557442m E 4836621m N
 MGRS
+
+#### GPS Satellite:
+#### GPS Receivers:
