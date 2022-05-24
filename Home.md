@@ -1,4 +1,4 @@
-### Resources
+### Resources:
 * https://www.youtube.com/watch?v=FU_pY2sTwTA
 * https://www.youtube.com/watch?v=wCcARVbL_Dk
 * https://www.gps.gov/multimedia/poster/poster-web.pdf
