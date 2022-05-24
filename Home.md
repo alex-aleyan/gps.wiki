@@ -1,4 +1,4 @@
-Resources
+### Resources
 * https://www.youtube.com/watch?v=FU_pY2sTwTA
 * https://www.youtube.com/watch?v=wCcARVbL_Dk
 * https://www.gps.gov/multimedia/poster/poster-web.pdf
@@ -50,6 +50,8 @@ Resources
                 * GNSS, all Global Navigation Satellite Systems
                 * GLONASS, QZSS, Beidou, Galileo, IRNSS, and Future GPS (GPS III)
                 * Navigation in Our Lives: GPS everywhere
+
+### Theory:
 
 **NAVSTAR** (US), **GLONASS** (RU), **GALLEO** (EU), **IRNSS** (India - non Global), **BEI-DOuw2** (China - non Global)
 
