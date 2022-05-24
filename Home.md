@@ -51,35 +51,34 @@
                 * GLONASS, QZSS, Beidou, Galileo, IRNSS, and Future GPS (GPS III)
                 * Navigation in Our Lives: GPS everywhere
 
-### Theory:
-
-**NAVSTAR** (US), **GLONASS** (RU), **GALLEO** (EU), **IRNSS** (India - non Global), **BEI-DOuw2** (China - non Global)
-
 #### Overview :
 * GPS is comprised of 
-    * **GPS satellite**: sends the location of the satellite w/r to Earth and the time the signal was sent (based on **Atomic Clock** found on board).
+    * **GPS satellite**: 
+        * sends two major pieces of information which are 
+            * the **location** of the satellite with respect to the Earth.
+            * the **time** the signal was sent (based on **Atomic Clock** found on board).
+        * Contains these hardware:
+            * **GPS almanac**: used by **GPS satellite** to keep track of its own **location** with respect to earth; also this information is updated from ground stations.
+            * **Atomic Clock**.
     * **GPS Receiver**: receives this **time stamp** and determines its **distance** from the satellite based on the **time** the signal was launched vs the time the signal was received. 
     * The **Ground Stations** utilize **radars** to determine the satellite's **location** in space and update the satellite with its **location** with respect to earth since moon's gravity affects the satellite's movement in the orbit.
 Location Mapping (**trilateration** not to be confused with **triangulation** nor **multilateration**): 
 * **2D trilateration** - calculates **Latitude** and **Longitude** (Meridians)
 * **3D trilateration** - same as 2D but includes **altitude**. 
-Hardware on board of a satellite:
-* **GPS almanac**: used by **GPS satellite** to keep track of its own **location** with respect to earth; also this information is updated from ground stations.
-* **Atomic Clock**.
-Precision:
-* 1 ns delay causes 1 foot (13 cm; sounds like it should be much greater distance) error.
-* **Ionosphere** affects precision of the signal since the signal passing thru it experiences **refraction**.
-* Clock precision of a **GPS receiver**:   1/10^5 or 10/10^6  (ten of a billionth) of a second.
-* General Relativity
-    * **Gravity Effect** (**General Relativity**): Time runs **faster** as gravitation force **weakens** meaning satellite clocks run faster causing **-7 us error** every 24 hours.
-    * **Speed Effect** (**Special Relativity**): Due to Satellite to Earth rotational speed difference, the satellite's clock run **+45.850 us slower every 24 hours.
-    * 45.850 us - 7 us = 38.6 us per day (10 km per day pseudo-range error) - resolved by running the **GPS receiver**'s clocks at slightly **slower** frequency  (**10.22999999543 MHz** instead of **10.23 MHz**)
-Projections:
-* **Mollweide** Projection (True **Shape**)
-* **Cylindrical Equal-Area** Projection (True **Area**))
-* **Mercator** Projection (True **Direction**).
-* **Lambert Conformal Conic** Projection (cone over the earth; earth is projected onto the cone; the cone is unrolled.)
-* All projections distort the earth.
+* Precision/Performance:
+    * 1 ns delay causes 1 foot (13 cm; sounds like it should be much greater distance) error.
+    * **Ionosphere** affects precision of the signal since the signal passing thru it experiences **refraction**.
+    * Clock precision of a **GPS receiver**:   1/10^5 or 10/10^6  (ten of a billionth) of a second.
+    * General Relativity
+        * **Gravity Effect** (**General Relativity**): Time runs **faster** as gravitation force **weakens** meaning satellite clocks run faster causing **-7 us error** every 24 hours.
+        * **Speed Effect** (**Special Relativity**): Due to Satellite to Earth rotational speed difference, the satellite's clock run **+45.850 us slower every 24 hours.
+        * 45.850 us - 7 us = 38.6 us per day (10 km per day pseudo-range error) - resolved by running the **GPS receiver**'s clocks at slightly **slower** frequency  (**10.22999999543 MHz** instead of **10.23 MHz**)
+* Projections:
+    * **Mollweide** Projection (True **Shape**)
+    * **Cylindrical Equal-Area** Projection (True **Area**))
+    * **Mercator** Projection (True **Direction**).
+    * **Lambert Conformal Conic** Projection (cone over the earth; earth is projected onto the cone; the cone is unrolled.)
+    * All projections distort the earth.
 
 **Datums** and **Coordinate systems**:
 * **Datum** defines where a **cartesian origin** is set (**NAD83**, NAD27 all use different geographical location). 
@@ -91,9 +90,14 @@ Projections:
     * **Rectangular coordinate system** (UTM/UPS Universal Transverse Mercator is commonly used by GPS)
     * How about mixed coordinate systems that use both angle and distance like **Spherical Coordinate System**.
 
-UTM/UPS
-* Example: 11T 0557442m E 4836621m N
-MGRS
+* UTM/UPS
+    * Example: 11T 0557442m E 4836621m N
+* MGRS
+
+* **NAVSTAR** (US), **GLONASS** (RU), **GALLEO** (EU), **IRNSS** (India - non Global), **BEI-DOuw2** (China - non Global)
 
 #### GPS Satellite:
+* Transmits this content:
+    * Navigation Message
+    * Navigation Signals.
 #### GPS Receivers:
