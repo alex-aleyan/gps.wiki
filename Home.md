@@ -11,6 +11,45 @@ Resources
         * [Global Positioning System: Signals, Measurements, and Performance by Pratap Misra (Author), Per Enge](https://www.amazon.com/Global-Positioning-System-Measurements-Performance/dp/0970954425)
         * [A-GPS: Assisted GPS, GNSS, and SBAS by Frank van Diggelen ](https://www.amazon.com/GPS-Assisted-GPS-GNSS-SBAS/dp/1596933747/ref=sr_1_1?crid=2M6I4CK4LXX4I&keywords=A-GPS%3A+Assisted+GPS%2C+GNSS%2C+and+SBAS&qid=1653396913&s=books&sprefix=a-gps+assisted+gps%2C+gnss%2C+and+sbas%2Cstripbooks%2C40&sr=1-1)
             * see www.gps-lab.org 
+    * Syllabus:
+        * Part I. Fundamentals of GPS Introduction
+            * Introduction
+                * How GPS works and what it does for us (Enge)
+                * Course objectives & schedule (Enge, van Diggelen)
+                * The Joy of GPS (van Diggelen)
+	        
+            * Module 1: How GPS Works (Enge)
+                * How GPS works
+                * Navigation in Our Lives: The Exxon Valdez
+	        
+            * Module 2: Pseudoranges (Enge)
+                * Linearization & error analysis
+                * Accuracy & dilution of precision (DOP)
+                * Differential GPS
+                * Navigation in Our Lives: Landing Airplanes Using GPS
+                * Experiment A: Accuracy 
+	        
+            * Module 3: Orbits and Signals (Enge)
+                * Satellite orbits
+                * Signals, codes
+                * Navigation in Our Lives: Maritime & Air Surveillance
+                * Experiment B: Satellite Visibility
+        * Part II. Modern GPS receivers: cell phones, tablets and more!
+            * Module 4: Receiver Design Basics (van Diggelen)
+                * Power, Receiver design
+                * Acquisition
+                * Navigation in Our Lives: GPS in sports
+                * Experiment C: GPS Signal Power
+	        
+            * Module 5: Assisted GPS (van Diggelen)
+                * Supplanting the Navigation Message
+                * Improving Sensitivity
+                * Navigation in Our Lives: “There’s an app for that” 
+	        
+            * Module 6: The Future of GPS and Satellite Navigation (van Diggelen)
+                * GNSS, all Global Navigation Satellite Systems
+                * GLONASS, QZSS, Beidou, Galileo, IRNSS, and Future GPS (GPS III)
+                * Navigation in Our Lives: GPS everywhere
 
 **NAVSTAR** (US), **GLONASS** (RU), **GALLEO** (EU), **IRNSS** (India - non Global), **BEI-DOuw2** (China - non Global)
 
