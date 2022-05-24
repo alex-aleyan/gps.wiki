@@ -4,6 +4,7 @@ Resources
 * https://www.gps.gov/multimedia/poster/poster-web.pdf
 * https://www.youtube.com/watch?v=U3eX6QKS9kY
 * piazza.com course:
+    * Go see quizzes, homework and laboratories!
     * Lectures:
         * https://www.youtube.com/watch?v=o1Fyn_h6LKU&list=PLGvhNIiu1ubyEOJga50LJMzVXtbUq6CPo&index=1
     * Books:
