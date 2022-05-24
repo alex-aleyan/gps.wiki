@@ -4,9 +4,10 @@ Resources
 * https://www.gps.gov/multimedia/poster/poster-web.pdf
 * https://www.youtube.com/watch?v=U3eX6QKS9kY
 * https://www.youtube.com/watch?v=o1Fyn_h6LKU&list=PLGvhNIiu1ubyEOJga50LJMzVXtbUq6CPo&index=1
-* Books:
-    * [Global Positioning System: Signals, Measurements, and Performance by Pratap Misra (Author), Per Enge](https://www.amazon.com/Global-Positioning-System-Measurements-Performance/dp/0970954425)
-    * [A-GPS: Assisted GPS, GNSS, and SBAS by Frank van Diggelen ](https://www.amazon.com/GPS-Assisted-GPS-GNSS-SBAS/dp/1596933747/ref=sr_1_1?crid=2M6I4CK4LXX4I&keywords=A-GPS%3A+Assisted+GPS%2C+GNSS%2C+and+SBAS&qid=1653396913&s=books&sprefix=a-gps+assisted+gps%2C+gnss%2C+and+sbas%2Cstripbooks%2C40&sr=1-1)
+    * Books:
+        * [Global Positioning System: Signals, Measurements, and Performance by Pratap Misra (Author), Per Enge](https://www.amazon.com/Global-Positioning-System-Measurements-Performance/dp/0970954425)
+        * [A-GPS: Assisted GPS, GNSS, and SBAS by Frank van Diggelen ](https://www.amazon.com/GPS-Assisted-GPS-GNSS-SBAS/dp/1596933747/ref=sr_1_1?crid=2M6I4CK4LXX4I&keywords=A-GPS%3A+Assisted+GPS%2C+GNSS%2C+and+SBAS&qid=1653396913&s=books&sprefix=a-gps+assisted+gps%2C+gnss%2C+and+sbas%2Cstripbooks%2C40&sr=1-1)
+            * see www.gps-lab.org 
 
 **NAVSTAR** (US), **GLONASS** (RU), **GALLEO** (EU), **IRNSS** (India - non Global), **BEI-DOuw2** (China - non Global)
 
