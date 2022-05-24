@@ -64,6 +64,11 @@
         * receives the **Satellite Tx time** stamp and determines its **distance** from the satellite based on the **Satellite Tx time** and the **Receiver's Rx time**. 
     * The **Ground Stations** 
         * utilize **radars** to determine the satellite's **location** in space and update the satellite with its **location** with respect to earth since moon's gravity affects the satellite's movement in the orbit.
+* Operating principle: thus based on the information provided above, we can see that GPS location is determined based on: 
+    1. **Satellite's Tx Time**.
+    1. **Satellite's Location**.
+    1. **Receiver's Rx Time**.
+    1. **The Speed of Radio Wave (~300M m/s)**.
 * Location Mapping (**trilateration** not to be confused with **triangulation** nor **multilateration**): 
     * **2D trilateration** - calculates **Latitude** and **Longitude** (Meridians)
     * **3D trilateration** - same as 2D but includes **altitude**. 
