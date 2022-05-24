@@ -60,6 +60,10 @@
         * Contains these hardware:
             * **GPS almanac**: used by **GPS satellite** to keep track of its own **location** with respect to earth; also this information is updated from ground stations.
             * **Atomic Clock**.
+        * Orbits the satellites operate at:
+            * **LEO**: Lower Earth Orbit; satellites in this orbit cover very little earth surface and mostly used for survilance.
+            * **MEO**: Medium Earth Orbit; satellites in this orbit cover 1/3 of the Earth surface.
+            * **GEO**: Geostationary Equatorial Orbit; satellites in this orbit revolve with Earth and appear stationary as a result.
     * **GPS Receiver**:
         * receives the **Satellite Tx time** stamp and determines its **distance** from the satellite based on the **Satellite Tx time** and the **Receiver's Rx time**. 
     * The **Ground Stations** 
@@ -96,13 +100,11 @@
     * **Angular Coordinate System** (Lat/Long is a commonly used by GPS)
     * **Rectangular coordinate system** (UTM/UPS Universal Transverse Mercator is commonly used by GPS)
     * How about mixed coordinate systems that use both angle and distance like **Spherical Coordinate System**.
-
-* UTM/UPS
-    * Example: 11T 0557442m E 4836621m N
-* MGRS
-
+* say something:
+    * UTM/UPS
+        * Example: 11T 0557442m E 4836621m N 
+    * MGRS
 * **NAVSTAR** (US), **GLONASS** (RU), **GALLEO** (EU), **IRNSS** (India - non Global), **BEI-DOuw2** (China - non Global)
-
 #### GPS Satellite:
 * Transmits this content:
     * Navigation Message
