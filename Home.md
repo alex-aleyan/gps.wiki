@@ -62,10 +62,11 @@
             * **Atomic Clock**.
     * **GPS Receiver**:
         * receives the **Satellite Tx time** stamp and determines its **distance** from the satellite based on the **Satellite Tx time** and the **Receiver's Rx time**. 
-    * The **Ground Stations** utilize **radars** to determine the satellite's **location** in space and update the satellite with its **location** with respect to earth since moon's gravity affects the satellite's movement in the orbit.
-Location Mapping (**trilateration** not to be confused with **triangulation** nor **multilateration**): 
-* **2D trilateration** - calculates **Latitude** and **Longitude** (Meridians)
-* **3D trilateration** - same as 2D but includes **altitude**. 
+    * The **Ground Stations** 
+        * utilize **radars** to determine the satellite's **location** in space and update the satellite with its **location** with respect to earth since moon's gravity affects the satellite's movement in the orbit.
+* Location Mapping (**trilateration** not to be confused with **triangulation** nor **multilateration**): 
+    * **2D trilateration** - calculates **Latitude** and **Longitude** (Meridians)
+    * **3D trilateration** - same as 2D but includes **altitude**. 
 * Precision/Performance:
     * 1 ns delay causes 1 foot (13 cm; sounds like it should be much greater distance) error.
     * **Ionosphere** affects precision of the signal since the signal passing thru it experiences **refraction**.
