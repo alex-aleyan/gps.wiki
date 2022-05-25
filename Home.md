@@ -112,7 +112,7 @@
     <img src="https://github.com/alex-aleyan/gps/blob/main/001.png" width="800">
 
     * Image Source: [Lesson 1.7 Navigation Messages](https://www.youtube.com/watch?v=DM4bikQdbDA&list=PLGvhNIiu1ubyEOJga50LJMzVXtbUq6CPo&index=8)
-    * Orbit shape defining parameters:
+    * Orbit shape defining parameters (all contained in **Navigation Message**?):
         * 2*a - major axis
         * a - semi-major axis
         * e - eccentricity; if e=0, then it's a circle. GPS Orbits are close to circle but are in fact eliptic.Remember that earth is not necessary located at the center of the Orbit/Ellipse, but often at one of the focal.
