@@ -118,7 +118,7 @@
             * Subframe2 (TLM, HOW, Ephemeris Parameters)
             * Subframe3 (TLM, HOW, Ephemeris Parameters)
             * Subframe4 (Almanac and Health Data for Satellites 25-32, Special Messages, Satellite Configuration Flags, and Ionospheric and UTC Data)
-            * Subframe4 (Almanac and Health Data for Satellites 1-24, Almanac Reference Time, Almanac Week Number)
+            * Subframe5 (Almanac and Health Data for Satellites 1-24, Almanac Reference Time, Almanac Week Number)
         * Time Offset (relative to GPS System)
             * The difference between **factual Tx time** and **nominal Tx time**. 
             * Determined with the help of **Ground Stations**.
