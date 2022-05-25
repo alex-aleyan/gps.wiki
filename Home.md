@@ -117,9 +117,6 @@
         * Ω [Capital Omega]- right ascension of the ascending node; the angle of the vector (the vector stretching from the earth to the point on the orbit that crosses thru the equatorial place) with respect to the Vernal Equinox (what longitude is that? Greenwich, GB? ).
         * ω [Lower Case Omega] - ascending node to Perigee angle.
         * ν [nu[ - true anamely angle; satellite to Perigee
-    * 
-    * 
-        * 
 #### GPS Satellite:
 * A Satellite transmits 2 threads of data which are:
     * Navigation **Message**:
