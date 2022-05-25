@@ -111,6 +111,8 @@
     * Navigation Message
         * Transmitted at the bit rate of **50 bits/s**.
         * Contains the **Clock** (**Satellite's Tx Time**) and **Ephemeris** (**Satellite's Location**) information.
-        * Time Offset (relative to GPS System) - difference between **factual Tx time** and **nominal Tx time**.
+        * Time Offset (relative to GPS System)
+            * The difference between **factual Tx time** and **nominal Tx time**. 
+            * Determined with the help of **Ground Stations**.
     * Navigation Signals.
 #### GPS Receivers:
