@@ -108,13 +108,17 @@
 * **NAVSTAR** (US), **GLONASS** (RU), **GALLEO** (EU), **IRNSS** (India - non Global), **BEI-DOuw2** (China - non Global)
 #### GPS Satellite:
 * Transmits this content:
-    * Navigation Message
+    * Navigation **Message**:
         * Transmitted at the bit rate of **50 bits/s**.
         * Contains the **Clock** (**Satellite's Tx Time**) and **Ephemeris** (**Satellite's Location**) information.
+        * Each **message** consists of **25 Pages** ( takes **12.5 mins** = 25 Pages x 30 seconds = 750 sec).
+        * Each **Page** consists of **5 Subframes** (takes **30 seconds** = 5 subframes x 6 seconds per subframe).
+        * Each **Subframe** consists of 300 bits (takes **6 seconds** = 300 bits / 50 bps).
+        * Entire message repeats every 12.5 mins (
         * Time Offset (relative to GPS System)
             * The difference between **factual Tx time** and **nominal Tx time**. 
             * Determined with the help of **Ground Stations**.
-    * Navigation Signals.
+    * Navigation **Signals**:
 #### GPS Receivers:
 #### Ground Stations:
 - Responsibilities:
