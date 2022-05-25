@@ -60,17 +60,18 @@
         * Contains these hardware:
             * **GPS almanac**: used by **GPS satellite** to keep track of its own **location** with respect to earth; also this information is updated from ground stations.
             * **Atomic Clock**.
-        * Orbits the satellites operate at:
+        * satellites operate at:
             * **LEO**: Lower Earth Orbit; satellites in this orbit cover very little earth surface and mostly used for survilance.
             * **MEO**: Medium Earth Orbit; satellites in this orbit cover 1/3 of the Earth surface.
             * **GEO**: Geostationary Equatorial Orbit; satellites in this orbit revolve with Earth and appear stationary as a result.
+            * Orbits at the speed of about 2 miles per second.
     * **GPS Receiver**:
         * receives the **Satellite Tx time** stamp and determines its **distance** from the satellite based on the **Satellite Tx time** and the **Receiver's Rx time**. 
     * The **Ground Stations** 
         * utilize **radars** to determine the satellite's **location** in space and update the satellite with its **location** with respect to earth since moon's gravity affects the satellite's movement in the orbit.
 * Operating principle: thus based on the information provided above, we can see that GPS location is determined based on: 
     1. **Satellite's Tx Time**.
-    1. **Satellite's Location**.
+    1. **Satellite's Location** (a.k.a. Ephemeris).
     1. **Receiver's Rx Time**.
     1. **The Speed of Radio Wave (~300M m/s)**.
 * Location Mapping (**trilateration** not to be confused with **triangulation** nor **multilateration**): 
