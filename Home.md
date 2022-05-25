@@ -139,6 +139,9 @@
             * The difference between **factual Tx time** and **nominal Tx time**. 
             * Determined with the help of **Ground Stations**.
     * Navigation **Signals**:
+        * Message Carrier @ 1.57542 GHz
+        * Code @ 1.023 Mcps (Million Chips per Second)
+        * Navigation Data @ 50 bps.
 #### GPS Receivers:
 #### Ground Stations:
 - Responsibilities:
