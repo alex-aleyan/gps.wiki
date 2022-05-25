@@ -114,9 +114,9 @@
         * e - eccentricity; if e=0, then it's a circle. GPS Orbits are close to circle but are in fact eliptic.Remember that earth is not necessary located at the center of the Orbit/Ellipse, but often at one of the focal.
     * Orbit to Earth orientation parameters:
         * i - inclination; defines pitch/angle of the orbital place to equatorial place.
-        * Ω - right ascension of the ascending node; the angle of the vector (the vector stretching from the earth to the point on the orbit that crosses thru the equatorial place) with respect to the Vernal Equinox (what longitude is that? Greenwich, GB? ).
-        * ω - 
-    * 
+        * Ω [Capital Omega]- right ascension of the ascending node; the angle of the vector (the vector stretching from the earth to the point on the orbit that crosses thru the equatorial place) with respect to the Vernal Equinox (what longitude is that? Greenwich, GB? ).
+        * ω [Lower Case Omega] - ascending node to Perigee angle.
+        * ν [nu[ - true anamely angle; satellite to Perigee
     * 
     * 
         * 
