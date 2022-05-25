@@ -114,10 +114,15 @@
         * Each **message** consists of **25 Pages** ( takes **12.5 mins** = 25 Pages x 30 seconds = 750 sec).
         * Each **Page** consists of **5 Subframes** (takes **30 seconds** = 5 subframes x 6 seconds per subframe).
         * Each **Subframe** consists of 300 bits (takes **6 seconds** = 300 bits / 50 bps).
-        * Entire message repeats every 12.5 mins (
+            * Subframe1 (TLM, HOW, GPS Week Number, SV Accuracy and Health, Satellite Clock Correction Terms)
+            * Subframe2 (TLM, HOW, Ephemeris Parameters)
+            * Subframe3 (TLM, HOW, Ephemeris Parameters)
+            * Subframe4 (Almanac and Health Data for Satellites 25-32, Special Messages, Satellite Configuration Flags, and Ionospheric and UTC Data)
+            * Subframe4 (Almanac and Health Data for Satellites 1-24, Almanac Reference Time, Almanac Week Number)
         * Time Offset (relative to GPS System)
             * The difference between **factual Tx time** and **nominal Tx time**. 
             * Determined with the help of **Ground Stations**.
+        * Subframe 
     * Navigation **Signals**:
 #### GPS Receivers:
 #### Ground Stations:
