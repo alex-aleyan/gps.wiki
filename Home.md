@@ -109,5 +109,8 @@
 #### GPS Satellite:
 * Transmits this content:
     * Navigation Message
+        * Transmitted at the bit rate of **50 bits/s**.
+        * Contains the **Clock** (**Satellite's Tx Time**) and **Ephemeris** (**Satellite's Location**) information.
+        * Time Offset (relative to GPS System) - difference between **factual Tx time** and **nominal Tx time**.
     * Navigation Signals.
 #### GPS Receivers:
