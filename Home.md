@@ -107,7 +107,7 @@
     * MGRS
 * **NAVSTAR** (US), **GLONASS** (RU), **GALLEO** (EU), **IRNSS** (India - non Global), **BEI-DOuw2** (China - non Global)
 #### GPS Satellite:
-* Transmits this content:
+* A Satellite transmits 2 threads of data which are:
     * Navigation **Message**:
         * Transmitted at the bit rate of **50 bits/s**.
         * Contains the **Clock** (**Satellite's Tx Time**) and **Ephemeris** (**Satellite's Location**) information.
@@ -124,6 +124,7 @@
             * Determined with the help of **Ground Stations**.
         * Subframe 
     * Navigation **Signals**:
+* 
 #### GPS Receivers:
 #### Ground Stations:
 - Responsibilities:
