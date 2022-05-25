@@ -116,3 +116,11 @@
             * Determined with the help of **Ground Stations**.
     * Navigation Signals.
 #### GPS Receivers:
+#### Ground Stations:
+- Responsibilities:
+    - Tracks GPS Satellite's factual location.
+    - Estimates satellite's clock and orbit.
+    - Keeps GPS time
+    - Uploads data (to the receiver?) that describes each satellite's correct clock and orbit.
+    - Commands maneuvers to correct the orbit or to compensate for any satellite failures.
+    - Commands small clock corrections.
