@@ -107,6 +107,20 @@
         * Example: 11T 0557442m E 4836621m N 
     * MGRS
 * **NAVSTAR** (US), **GLONASS** (RU), **GALLEO** (EU), **IRNSS** (India - non Global), **BEI-DOuw2** (China - non Global)
+* Keplerian Elements:
+    * Orbit shape defining parameters:
+        * 2*a - major axis
+        * a - semi-major axis
+        * e - eccentricity; if e=0, then it's a circle. GPS Orbits are close to circle but are in fact eliptic.Remember that earth is not necessary located at the center of the Orbit/Ellipse, but often at one of the focal.
+    * Orbit to Earth orientation parameters:
+        * i - inclination; defines pitch/angle of the orbital place to equatorial place.
+        * Ω - right ascension of the ascending node; the angle of the vector (the vector stretching from the earth to the point on the orbit that crosses thru the equatorial place) with respect to the Vernal Equinox (what longitude is that? Greenwich, GB? ).
+        * 
+        * 
+    * 
+    * 
+    * 
+        * 
 #### GPS Satellite:
 * A Satellite transmits 2 threads of data which are:
     * Navigation **Message**:
