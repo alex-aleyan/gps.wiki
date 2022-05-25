@@ -53,7 +53,7 @@
 
 #### Overview :
 * GPS is comprised of 
-    * **GPS satellite**: 
+    * **GPS satellite** (Space Segment): 
         * sends two major pieces of information which are 
             * the **Satellite Tx time** the signal was launched by the satellite (based on **Atomic Clock** found on board).
             * the **Satellite's location** with respect to the Earth at the time of transmission.
@@ -65,9 +65,9 @@
             * **MEO**: Medium Earth Orbit; satellites in this orbit cover 1/3 of the Earth surface.
             * **GEO**: Geostationary Equatorial Orbit; satellites in this orbit revolve with Earth and appear stationary as a result.
             * Orbits at the speed of about 2 miles per second.
-    * **GPS Receiver**:
+    * **GPS Receiver** (User Segment):
         * receives the **Satellite Tx time** stamp and determines its **distance** from the satellite based on the **Satellite Tx time** and the **Receiver's Rx time**. 
-    * The **Ground Stations** 
+    * The **Ground Stations** (Control Segment):
         * utilize **radars** to determine the satellite's **location** in space and update the satellite with its **location** with respect to earth since moon's gravity affects the satellite's movement in the orbit.
 * Operating principle: thus based on the information provided above, we can see that GPS location is determined based on: 
     1. **Satellite's Tx Time**.
