@@ -119,7 +119,7 @@
             * **Subframe3** (TLM, HOW, Ephemeris Parameters)
             * **Subframe4** (Almanac and Health Data for Satellites 25-32, Special Messages, Satellite Configuration Flags, and Ionospheric and UTC Data)
             * **Subframe5** (Almanac and Health Data for Satellites 1-24, Almanac Reference Time, Almanac Week Number)
-            * Note: **Subframe4** and **Subframe5** contain **Almanac Information** which contains data about **current satellite** and **all other satellites**. Because this information is vast, it is **NOT** sent over **a signal Page/Frame** but requires **multiple Pages/Frames** for it all to be transmitted to a **GPS Receiver**.
+            * Note: **Subframe4** and **Subframe5** contain **Almanac Information** which contains data about **current satellite** and **all other satellites**. Because this information is vast, it is **NOT** sent over **a signal Page/Frame** but requires **all 25 Pages/Frames** for it all to be transmitted to a **GPS Receiver**.
         * **Time Offset** (relative to GPS System)
             * The difference between **factual Tx time** and **nominal Tx time**. 
             * Determined with the help of **Ground Stations**.
