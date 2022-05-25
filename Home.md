@@ -108,6 +108,10 @@
     * MGRS
 * **NAVSTAR** (US), **GLONASS** (RU), **GALLEO** (EU), **IRNSS** (India - non Global), **BEI-DOuw2** (China - non Global)
 * Keplerian Elements:
+
+    <img src="https://github.com/alex-aleyan/gps/blob/main/001.png" width="800">
+
+    * Image Source: [Lesson 1.7 Navigation Messages](https://www.youtube.com/watch?v=DM4bikQdbDA&list=PLGvhNIiu1ubyEOJga50LJMzVXtbUq6CPo&index=8)
     * Orbit shape defining parameters:
         * 2*a - major axis
         * a - semi-major axis
