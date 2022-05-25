@@ -67,7 +67,7 @@
             * Orbits at the speed of about 2 miles per second.
     * **GPS Receiver** (User Segment):
         * receives the **Satellite Tx time** stamp and determines its **distance** from the satellite based on the **Satellite Tx time** and the **Receiver's Rx time**. 
-    * The **Ground Stations** (Control Segment):
+    * **Ground Stations** (Control Segment):
         * utilize **radars** to determine the satellite's **location** in space and update the satellite with its **location** with respect to earth since moon's gravity affects the satellite's movement in the orbit.
 * Operating principle: thus based on the information provided above, we can see that GPS location is determined based on: 
     1. **Satellite's Tx Time**.
