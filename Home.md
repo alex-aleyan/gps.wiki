@@ -58,7 +58,7 @@
             * the **Satellite Tx time** the signal was launched by the satellite (based on **Atomic Clock** found on board).
             * the **Satellite's location** with respect to the Earth at the time of transmission.
         * Contains these hardware:
-            * **GPS almanac**: used by **GPS satellite** to keep track of its own **location** with respect to earth; also this information is updated from ground stations.
+            * **GPS almanac**: used by **GPS satellite** to keep track of its own **location** with respect to earth; also this information is updated from ground stations and contains info about other satellites as well..
             * **Atomic Clock**.
         * satellites operate at:
             * **LEO**: Lower Earth Orbit; satellites in this orbit cover very little earth surface and mostly used for survilance.
