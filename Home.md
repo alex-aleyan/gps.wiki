@@ -5,6 +5,7 @@
 * https://www.youtube.com/watch?v=U3eX6QKS9kY
 * https://www.e-education.psu.edu/geog862/node/1753
 * https://www.e-education.psu.edu/geog862/node/1742#:~:text=The%20C%2FA%20Code%20or,carrier%20by%20phase%20modulation%2C%20too.
+* https://hackaday.io/project/20965-full-stack-gps-receiver
 * piazza.com course:
     * Go see quizzes, homework and laboratories!
     * Lectures:
