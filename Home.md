@@ -3,6 +3,8 @@
 * https://www.youtube.com/watch?v=wCcARVbL_Dk
 * https://www.gps.gov/multimedia/poster/poster-web.pdf
 * https://www.youtube.com/watch?v=U3eX6QKS9kY
+* https://www.e-education.psu.edu/geog862/node/1753
+* https://www.e-education.psu.edu/geog862/node/1742#:~:text=The%20C%2FA%20Code%20or,carrier%20by%20phase%20modulation%2C%20too.
 * piazza.com course:
     * Go see quizzes, homework and laboratories!
     * Lectures:
@@ -141,8 +143,7 @@
             * Determined with the help of **Ground Stations**.
     * Navigation **Signals**:
         * Message Carrier @ 1.57542 GHz
-        * Code @ 1.023 Mcps (Million Chips per Second)
-        * Navigation Data @ 50 bps.
+        * Navigation Data @ 50 bps and Code @ 1.023 Mcps (Million Chips per Second) are modulated onto the Message Carrier via Phase Modulation.
 #### GPS Receivers:
 #### Ground Stations:
 - Responsibilities:
