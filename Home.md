@@ -122,7 +122,8 @@
         * ω [Lower Case Omega] - ascending node to Perigee angle.
         * ν [nu[ - true anamely angle; satellite to Perigee
 #### GPS Satellite:
-* A Satellite transmits 2 threads of data (actually 3 pairs of Message+Signals pairs) which are:
+* Each Satellite sends 3 pairs of the GPS Links.
+* A Navigation Link consists of 2 threads of data - Navigation Signal and Navigation Message:
     * Navigation **Message**:
         * Transmitted at the bit rate of **50 bits/s**.
         * Contains the **Clock** (**Satellite's Tx Time**) and **Ephemeris** (**Satellite's Location**) information.
