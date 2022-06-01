@@ -1,3 +1,4 @@
+Stopped at 1.7 lesson
 ### Resources:
 * https://www.youtube.com/watch?v=FU_pY2sTwTA
 * https://www.youtube.com/watch?v=wCcARVbL_Dk
