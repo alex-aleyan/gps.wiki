@@ -143,8 +143,8 @@
             * The difference between **factual Tx time** and **nominal Tx time**. 
             * Determined with the help of **Ground Stations**.
     * Navigation **Signals**:
-        * Message Carrier @ 1.57542 GHz
-        * Navigation Data @ 50 bps and Code @ 1.023 Mcps (Million Chips per Second) are modulated onto the Message Carrier via Phase Modulation.
+        * **Message Carrier** **@ 1.57542 GHz** for **L1** and **@ 1.2276 GHz** for **L2**.
+        * **Navigation Data** **@ 50 bps** and **Code @ 1.023 Mcps** (Million Chips per Second) are modulated onto the **Message Carrier** via **Phase Modulation**.
 #### GPS Receivers:
 #### Ground Stations:
 - Responsibilities:
